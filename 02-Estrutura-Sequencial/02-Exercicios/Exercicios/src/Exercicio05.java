@@ -11,12 +11,10 @@ public class Exercicio05 {
         Scanner sc = new Scanner(System.in);
 
         // 2. Leitura direta sem nextLine() no meio
-        int codPeca1 = sc.nextInt();
         int qtdPecas1 = sc.nextInt();
         double valorPeca1 = sc.nextDouble();
         double totalPeca1 = valorPeca1 * qtdPecas1;
 
-        int codPeca2 = sc.nextInt();
         int qtdPecas2 = sc.nextInt();
         double valorPeca2 = sc.nextDouble();
         double totalPeca2 = valorPeca2 * qtdPecas2;
