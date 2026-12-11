@@ -1,4 +1,4 @@
-public class App {
+public class ExpressoesComparativas {
     public static void main(String[] args) throws Exception {
         int x = 5;
 
