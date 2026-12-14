@@ -12,7 +12,7 @@ public class Exercicio01 {
         if (n < 0) {
             System.out.println("NEGATIVO");
         } else {
-            System.out.println("POSITIVO");
+            System.out.println("NAO NEGATIVO");
         }
 
         sc.close();
